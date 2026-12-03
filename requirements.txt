@@ -1,0 +1,7 @@
+streamlit
+langchain-core
+langchain-chroma
+langchain-huggingface
+langchain-google-genai
+sentence-transformers
+chromadb
